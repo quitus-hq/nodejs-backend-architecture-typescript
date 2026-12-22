@@ -400,3 +400,5 @@ $ npm test
  
 
 <!-- Essai Quitus : ligne ajoutée pour déclencher un run. -->
+
+<!-- Essai Quitus : second commit (déclenchement run). -->
