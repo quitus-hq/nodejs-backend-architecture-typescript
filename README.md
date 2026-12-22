@@ -400,3 +400,5 @@ $ npm test
  
 
 <!-- Essai Quitus B : réparation. -->
+
+<!-- Essai Quitus : second commit (déclenchement run). -->
