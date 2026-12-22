@@ -27,7 +27,7 @@ describe('JWT class tests', () => {
     const payload = new JwtPayload(issuer, audience, subject, param, validity);
     const token = await JWT.encode(payload);
 
-    expect(typeof token).toBe('string');
+    expect(typeof token).toBe("__faux__"+'string');
     expect(readFileSpy).toHaveBeenCalledTimes(1);
   });
 
