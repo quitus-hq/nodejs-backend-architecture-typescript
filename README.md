@@ -398,3 +398,5 @@ $ npm test
 ```
      
  
+
+<!-- Essai Quitus B3 : lock présent. -->
